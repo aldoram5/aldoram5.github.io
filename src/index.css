@@ -14,13 +14,7 @@
   }
 
   :focus-visible {
-    @apply outline-hidden ring-2 ring-crimson-600 ring-offset-2 ring-offset-white dark:ring-crimson-400 dark:ring-offset-gray-900;
-  }
-
-  /* Preserve the clickable cursor used before Tailwind 4. */
-  button:not(:disabled),
-  [role="button"]:not(:disabled) {
-    cursor: pointer;
+    @apply outline-none ring-2 ring-crimson-600 ring-offset-2 ring-offset-white dark:ring-crimson-400 dark:ring-offset-gray-900;
   }
 
   /* Light mode styles */
